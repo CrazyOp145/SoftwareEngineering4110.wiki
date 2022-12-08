@@ -10,8 +10,8 @@ WSU INC. Wholesale Food Distribution (WFD) is a wholesale food distribution app 
 
 ### Item Profiles
 * After the user signs in, the system will determine the role of the user and give them certain abilities depending on the type of their role. 
-The purchaser users; owner users; inventory manager users shall allow creating item profiles. 
-The purchaser users; owner users shall allow updating any items.
-The purchaser users; owner users shall allow search items by its id; name or expiration date. 
-The purchaser users; owner users; inventory manager users shall allow deleting any items.
-All users shall able to see a list of items in the system.
+* The purchaser users; owner users; inventory manager users shall allow creating item profiles. 
+* The purchaser users; owner users shall allow updating any items.
+* The purchaser users; owner users shall allow search items by its id; name or expiration date. 
+* The purchaser users; owner users; inventory manager users shall allow deleting any items.
+* All users shall able to see a list of items in the system.
