@@ -12,4 +12,5 @@
 *
 
 ### David Her
-*
+* Creating a of Login Validation
+* Implement function usage of .csv files to read and write.
