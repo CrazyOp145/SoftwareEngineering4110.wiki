@@ -15,3 +15,6 @@ WSU INC. Wholesale Food Distribution (WFD) is a wholesale food distribution app 
 * The purchaser users; owner users shall allow search items by its id; name or expiration date. 
 * The purchaser users; owner users; inventory manager users shall allow deleting any items.
 * All users shall able to see a list of items in the system.
+### <a href="https://github.com/CrazyOp145/SoftwareEngineering4110/blob/main/CSC4110-GroupProject/src/Profiles/PurchaseOrder/README">Purchase Order</a>
+* The purchaser users shall allow creating a purchase order.
+* The purchaser users shall allow searching for existing purchase order.
