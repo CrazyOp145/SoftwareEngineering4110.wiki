@@ -13,7 +13,7 @@ WSU INC. Wholesale Food Distribution (WFD) is a wholesale food distribution app 
 * Owner Users are able to create user accounts, item profiles, and customer profiles.
 * Users are able to search, delete, and update specific profiles based on the user role.
 
-### <a href="https://github.com/CrazyOp145/SoftwareEngineering4110/blob/main/CSC4110-GroupProject/src/Profiles/Items/README">Item Profiles</a>
+### <a href="https://github.com/CrazyOp145/SoftwareEngineering4110/blob/main/src/Profiles/Items/README">Item Profiles</a>
 * After the user signs in, the system will determine the role of the user and give them certain abilities depending on the type of their role. 
 * The purchaser users; owner users; inventory manager users shall allow creating item profiles. 
 * The purchaser users; owner users shall allow updating any items.
@@ -21,7 +21,7 @@ WSU INC. Wholesale Food Distribution (WFD) is a wholesale food distribution app 
 * The purchaser users; owner users; inventory manager users shall allow deleting any items.
 * All users shall able to see a list of items in the system.
 
-### <a href="https://github.com/CrazyOp145/SoftwareEngineering4110/blob/main/CSC4110-GroupProject/src/Profiles/PurchaseOrder/README">Purchase Order</a>
+### <a href="https://github.com/CrazyOp145/SoftwareEngineering4110/blob/main/src/Profiles/PurchaseOrder/README">Purchase Order</a>
 * The purchaser users shall allow creating a purchase order.
 * The purchaser users shall allow searching for existing purchase order.
 
