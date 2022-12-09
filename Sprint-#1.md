@@ -12,5 +12,20 @@
 *
 
 ### David Her
-* Creating a of Login Validation
+* Create functions to create user profile of Login Validation.
 * Implement function usage of .csv files to read and write.
+
+## Acceptance Criteria of Sprint
+
+### Mahz Alam
+*
+
+### Paulo Burgess
+*
+
+### Shijie Du
+*
+
+### David Her
+* Create functions within Login Validation that create a user profile
+* Create functions that will read and write to a csv file
