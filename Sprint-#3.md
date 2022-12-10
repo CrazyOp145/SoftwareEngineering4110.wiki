@@ -26,7 +26,12 @@
 *
 
 ### Paulo Burgess
-* 
+* Implement the delete and update customer profiles and link them to UI
+* Implement Create Customer Orders and link to UI
+* Implement all usertype restrictions on functions
+* Ensure all restrictions on all user inputs are correct and meet the requirements
+* Implement the Observer to notify salespersons when there are two or more items expired.
+* Implemented deleting invoices linked to a customer on deletion using a sample file
 
 ### Shijie Du
 *
