@@ -16,7 +16,7 @@
 * Create functions to create user profile of Login Validation.
 * Implement function usage of .csv files to read and write.
 
-## Acceptance Criteria of Sprint
+## End of Sprint Tasks Completed
 
 ### Mahz Alam
 *
