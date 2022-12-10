@@ -36,6 +36,10 @@
 * Complete implementation of GUI for creating item profiles.
 * Complete implementation of GUI for searching, updating, and deleting item profiles.
 * Add User menu GUI, linked all other pages to the menu page.
+* Created class for creating purchase order. 
+* Implemented GUI for purchase order.
+* Add validation for expiration days, purchase, selling price and quantity
+* Add restriction for picking the past date. 
 ### David Her
 * Completed the writing and reading functions from a .csv file
 * Completed the function to createUserProfile which outputs to the .csv
