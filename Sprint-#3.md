@@ -3,7 +3,10 @@
 ## Sprint Goals
 
 ### Mahz Alam
-*
+* Wrap up Feature 3
+* Begin Feature 7 and attempt to complete what I can
+* Work with team to complete Wiki page
+* Create csv file for Customer Invoice so team can start testing.
 
 ### Paulo Burgess
 * Implement the delete and update customer profiles and link them to UI
@@ -27,7 +30,11 @@
 ## End of Sprint Tasks Completed
 
 ### Mahz Alam
-*
+* Feature 3 semi completed
+* Implemented search and update for vendor file, linked to UI
+* CustomerOrder readable
+* Logic for writing Customer Invoice created
+* Fix fxml file viewability.
 
 ### Paulo Burgess
 * Implement the delete and update customer profiles and link them to UI
