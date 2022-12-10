@@ -3,7 +3,9 @@
 ## Sprint Goals
 
 ### Mahz Alam
-*
+* Begin Feature 3
+* Create Profiles Factory
+* Create and Implement Vendor Profile 
 
 ### Paulo Burgess
 * Create The Profiles Factory
@@ -19,7 +21,7 @@
 ## End of Sprint Tasks Completed
 
 ### Mahz Alam
-*
+* Began inputs for Vendor Profile
 
 ### Paulo Burgess
 * Create The Profiles Factory
