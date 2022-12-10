@@ -3,7 +3,9 @@
 ## Sprint Goals
 
 ### Mahz Alam
-*
+* Complete Creation of Vendor Class
+* Create Search, Update and Delete Function
+* Change Profile Factory to follow Factory Method
 
 ### Paulo Burgess
 * Create All different User Type classes
@@ -23,7 +25,9 @@
 ## End of Sprint Tasks Completed
 
 ### Mahz Alam
-*
+* Factory Method repaired
+* Changed design of ProfileFactory
+* Completed Create Vendor Profile
 
 ### Paulo Burgess
 * Create All different User Type classes
