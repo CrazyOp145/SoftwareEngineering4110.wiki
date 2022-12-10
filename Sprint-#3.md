@@ -17,3 +17,17 @@
 
 ### David Her
 *
+
+## End of Sprint Tasks Completed
+
+### Mahz Alam
+*
+
+### Paulo Burgess
+* 
+
+### Shijie Du
+*
+
+### David Her
+*
