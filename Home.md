@@ -48,8 +48,8 @@ WSU INC. Wholesale Food Distribution (WFD) is a wholesale food distribution app 
 | --- | --- | --- | --- | --- |
 | Code Design | 25% | 30% | 35% | 25% |
 | Wiki Design | 25% | 25% | 20% | 35% |
-| Code Research | 30% | 25% | 25% | 10% |
-| Debugging | 20% | 30% | 20% | 30% |
+| Code Research | 25% | 25% | 25% | 10% |
+| Debugging | 25% | 30% | 20% | 30% |
 | Total | 100% | 100% | 100% | 100% |
 
 
