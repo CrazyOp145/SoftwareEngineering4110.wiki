@@ -46,9 +46,9 @@ WSU INC. Wholesale Food Distribution (WFD) is a wholesale food distribution app 
 
 | Members | Mahz Alam | Paulo Burgess | Shijie Du | David Her |
 | --- | --- | --- | --- | --- |
-| Code Design | 20% | 30% | 40% | 25% |
+| Code Design | 15% | 30% | 40% | 25% |
 | Wiki Design | 30% | 15% | 15% | 30% |
-| Code Research | 25% | 25% | 25% | 10% |
+| Code Research | 30% | 25% | 25% | 10% |
 | Debugging | 25% | 30% | 20% | 35% |
 | Total | 100% | 100% | 100% | 100% |
 
