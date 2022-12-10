@@ -6,7 +6,8 @@
 *
 
 ### Paulo Burgess
-*
+* Create The Profiles Factory
+* Implement the Customer Profiles Class
 
 ### Shijie Du
 *
@@ -21,8 +22,8 @@
 *
 
 ### Paulo Burgess
-*
-
+* Create The Profiles Factory
+* Implement the Customer Profiles Class
 ### Shijie Du
 *
 
