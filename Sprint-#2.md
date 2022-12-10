@@ -15,7 +15,9 @@
 *
 
 ### David Her
-*
+* Finish writing and reading .csv Files
+* Finish creating function to CreateUserProfile.
+
 ## End of Sprint Tasks Completed
 
 ### Mahz Alam
@@ -28,4 +30,5 @@
 *
 
 ### David Her
-*
+* Completed the writing and reading functions from a .csv file
+* Completed the function to createUserProfile which outputs to the .csv
