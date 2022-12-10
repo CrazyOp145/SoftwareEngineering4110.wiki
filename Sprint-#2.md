@@ -12,7 +12,9 @@
 * Design what the sample customer order will look like
 
 ### Shijie Du
-*
+* Implement the search, update, and delete item profile feature.
+* Implement GUI for creating item profiles.
+* Implement GUI for searching, updating, and deleting item profiles.
 
 ### David Her
 * Finish writing and reading .csv Files
@@ -30,8 +32,10 @@
 * Design what the sample customer order will look like
 * Linked creating customer profiles to the UI
 ### Shijie Du
-*
-
+* Complete implementation of the search, update, and delete item profile feature.
+* Complete implementation of GUI for creating item profiles.
+* Complete implementation of GUI for searching, updating, and deleting item profiles.
+* Add User menu GUI, linked all other pages to the menu page.
 ### David Her
 * Completed the writing and reading functions from a .csv file
 * Completed the function to createUserProfile which outputs to the .csv
