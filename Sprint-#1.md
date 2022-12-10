@@ -24,10 +24,11 @@
 ### Paulo Burgess
 * Create The Profiles Factory
 * Implement the Customer Profiles Class
+
 ### Shijie Du
 *
 
 ### David Her
-* Created a function within the Login Validation that creates a user profile
-* Created functions that will read and write to a csv file
+* Completed the creation of the function that creates a user profile within the Login Validation 
+* Completed the creation of a csv reader and writer.
 * Created a class to check inputs of the User to match given criteria
