@@ -24,8 +24,11 @@
 *
 
 ### Paulo Burgess
-* 
-
+* Create All different User Type classes
+* Create Write to customerprofiles csv file
+* Implement search customer function
+* Design what the sample customer order will look like
+* Linked creating customer profiles to the UI
 ### Shijie Du
 *
 
