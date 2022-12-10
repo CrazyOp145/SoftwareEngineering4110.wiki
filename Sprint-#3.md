@@ -1,4 +1,4 @@
-# Sprint #3: 11/04/2022 - 11/09/2022
+# Sprint #3: 12/04/2022 - 12/09/2022
 
 ## Sprint Goals
 
@@ -13,7 +13,7 @@
 * Implement the Observer to notify salespersons when there are two or more items expired.
 
 ### Shijie Du
-*
+* 
 
 ### David Her
 * Create and Implement Login UI
