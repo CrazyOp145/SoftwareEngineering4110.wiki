@@ -36,6 +36,18 @@ WSU INC. Wholesale Food Distribution (WFD) is a wholesale food distribution app 
 * When a salesperson logs in to the application it will allow them to create a customer order.
 * They will be able to select items from a list of items as well as selecting what customer the order will be linked to. 
 
+## UML Diagrams
+
+
+## Efforts Breakdown
+
+| Members | Mahz Alam | Paulo Burgess | Shijie Du | David Her |
+| --- | --- | --- | --- | --- |
+| Design | | | | |
+| Requirements Analysis | | | | |
+| Debugging | | | | |
+
+
 ## Sprints
 * <a href="https://github.com/CrazyOp145/SoftwareEngineering4110/wiki/Sprint-%231"> Sprint #1 </a>
 * <a href="https://github.com/CrazyOp145/SoftwareEngineering4110/wiki/Sprint-%232"> Sprint #2 </a>
