@@ -16,7 +16,9 @@
 *
 
 ### David Her
-*
+* Create and Implement Login UI
+* Create and Implement Create, Update, Search, and Delete User Profile.
+* Update application to be able to pass user role. 
 
 ## End of Sprint Tasks Completed
 
@@ -30,4 +32,7 @@
 *
 
 ### David Her
-*
+* Completed Login UI for Users
+* Completed the creation of the Create, Update, Search, and Delete User Profiles.
+* Completed the update of the application
+* Reorganized all files into specified package
