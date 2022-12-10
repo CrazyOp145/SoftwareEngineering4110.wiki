@@ -13,8 +13,8 @@
 *
 
 ### David Her
-* Create functions to create user profile of Login Validation.
-* Implement function usage of .csv files to read and write.
+* Create functions to create user profile of Login Validation
+* Implement function usage of .csv files to read and write
 
 ## End of Sprint Tasks Completed
 
@@ -28,5 +28,6 @@
 *
 
 ### David Her
-* Create functions within Login Validation that create a user profile
-* Create functions that will read and write to a csv file
+* Created a function within the Login Validation that creates a user profile
+* Created functions that will read and write to a csv file
+* Created a class to check inputs of the User to match given criteria
