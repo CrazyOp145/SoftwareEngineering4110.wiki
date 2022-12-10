@@ -13,8 +13,12 @@
 * Implement the Observer to notify salespersons when there are two or more items expired.
 
 ### Shijie Du
-* 
-
+* Implement the view purchase order feature
+* Add restriction for the user type
+* Implement calculate purchase order total feature
+* Implement the observer for sending alert for two or more item out stock 
+* Fixing bug for previous built classes and GUI
+* Simulation Test 
 ### David Her
 * Create and Implement Login UI
 * Create and Implement Create, Update, Search, and Delete User Profile.
@@ -34,7 +38,15 @@
 * Implemented deleting invoices linked to a customer on deletion using a sample file
 
 ### Shijie Du
-*
+* Finish implementing the view purchase order feature
+* Add restriction for the user type
+* Finish implementing calculate purchase order total feature
+* Observer implemented
+* Implemented update vendor balance
+* Add restriction for decimal place shown in view purchase order
+* Added vendor information for create item profile
+* Added option to pick a vendor for creating a purchase order
+* Most of the bugs fixed
 
 ### David Her
 * Completed Login UI for Users
