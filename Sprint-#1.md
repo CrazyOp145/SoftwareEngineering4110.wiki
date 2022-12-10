@@ -10,7 +10,7 @@
 * Implement the Customer Profiles Class
 
 ### Shijie Du
-*
+* Create a factory pattern of item profile
 
 ### David Her
 * Create functions to create user profile of Login Validation
@@ -26,7 +26,7 @@
 * Implement the Customer Profiles Class
 
 ### Shijie Du
-*
+* Completed the factory pattern of the item profile. 
 
 ### David Her
 * Completed the creation of the function that creates a user profile within the Login Validation 
